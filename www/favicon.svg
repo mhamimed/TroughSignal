@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="TroughSignal">
+  <defs>
+    <linearGradient id="tsg" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.8" y="0.8" width="46.4" height="46.4" rx="12" fill="url(#tsg)"/>
+  <!-- concentration decaying toward the trough -->
+  <path d="M8 11 C10 29 20 35.5 41 36" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round"/>
+  <!-- the signal: Cycle-1 trough -->
+  <circle cx="21.66" cy="32.53" r="7" fill="none" stroke="#fff" stroke-width="1.6" opacity=".6"/>
+  <circle cx="21.66" cy="32.53" r="4.2" fill="#fff"/>
+  <circle cx="21.66" cy="32.53" r="1.7" fill="#1D4ED8"/>
+</svg>
